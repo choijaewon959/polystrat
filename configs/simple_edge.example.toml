@@ -1,0 +1,9 @@
+[strategy]
+name = "simple_edge"
+fair_value = 0.55
+min_edge = 0.03
+quantity = 10
+
+[risk]
+max_position_usd = 100
+max_order_usd = 25

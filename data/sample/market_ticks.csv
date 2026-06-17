@@ -1,0 +1,6 @@
+timestamp,market_id,asset_id,question,outcome,bid,ask,mid,volume
+2026-01-01T00:00:00Z,market-1,yes-token,Will sample event happen?,YES,0.45,0.47,0.46,1200
+2026-01-01T00:01:00Z,market-1,yes-token,Will sample event happen?,YES,0.46,0.48,0.47,1350
+2026-01-01T00:02:00Z,market-1,yes-token,Will sample event happen?,YES,0.50,0.52,0.51,1500
+2026-01-01T00:03:00Z,market-1,yes-token,Will sample event happen?,YES,0.56,0.58,0.57,1700
+2026-01-01T00:04:00Z,market-1,yes-token,Will sample event happen?,YES,0.53,0.55,0.54,1650
